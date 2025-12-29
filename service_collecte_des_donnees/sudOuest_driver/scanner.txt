@@ -1,0 +1,1 @@
+C:\Users\mhmdz\Downloads\sonar-scanner-cli-7.0.2.4839-windows-x64\sonar-scanner-7.0.2.4839-windows-x64\binsonar-scanner.bat -D"sonar.projectKey=webdrivers" -D"sonar.sources=." -D"sonar.host.url=http://localhost:9000" -D"sonar.token=sqp_f63a6b555cadd4aec698f96414c481b0963d671e"

@@ -1,0 +1,29 @@
+classificateur_de_phishing/*
+logs/*
+models/*
+localai_tests/*
+
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.mypy_cache/
+detoxify_cache/
+
+# IDEs
+.vscode/
+
+# Logs
+logs/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db

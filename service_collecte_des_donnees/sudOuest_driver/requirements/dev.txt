@@ -1,0 +1,4 @@
+requests_html==0.10.0
+pydantic==2.10.6
+lxml_html_clean
+
